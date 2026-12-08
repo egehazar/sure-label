@@ -54,17 +54,34 @@ python -m sure_label.replay OWNER/REPO --config my-labels.json --n 200
    }
    ```
 
-2. Add the workflow from [`examples/workflow.yml`](examples/workflow.yml). Each run writes the label
-   probabilities to the job summary, so every decision can be checked.
+2. Add the workflow from [`examples/workflow.yml`](examples/workflow.yml) and push it. The push run
+   downloads the model once and caches it (issue-triggered runs are not allowed to save caches).
+   Each issue run then writes the label probabilities to the job summary, so every decision can be checked:
+
+   ```
+   #2: best guess bug at confidence 0.88 (threshold 0.7) -> applied bug in 11s
+
+   | label         | probability |
+   |---------------|-------------|
+   | bug           | 0.91        |
+   | question      | 0.06        |
+   | enhancement   | 0.03        |
+   | documentation | 0.01        |
+   ```
 
 Set `dry-run: "true"` to only write verdicts to the job summary for a while before letting it label.
+
+This repo labels its own issues with sure-label ([workflow](.github/workflows/sure-label.yml)).
+On a free `ubuntu-latest` runner with the cache warm, an issue run takes about 1 minute end to end,
+of which the model's decision is about 11 seconds.
 
 ## How it works
 
 - `llama-server` (stock llama.cpp release, CPU build) serves the model's `/v1/systemone` decision
   endpoint. sure-label asks one pick-one question per issue: the labels and their descriptions are the
   options; the answer is a probability for each label plus a confidence score.
-- The model file (4.5 GB) and server are cached with `actions/cache`, so only the first run downloads them.
+- The model file (4.5 GB) and server are cached with `actions/cache` by a push run on the default
+  branch; issue runs restore that cache instead of downloading.
 - An issue is title + the first ~1,500 characters of the body. On a laptop CPU, one issue takes 5–40 s.
 - Standard-library Python only.
 
@@ -72,7 +89,7 @@ Set `dry-run: "true"` to only write verdicts to the job summary for a while befo
 
 - Labels must be described in words the issue text can match: types (bug, docs, feature) work well;
   ownership labels ("team-x") need descriptions of what that team owns.
-- It labels each issue once, when it is opened. It does not re-label edited issues.
+- It labels each issue once, when it is opened. It does not re-label edited issues yet (#3).
 - Numbers above are two repos with type labels. Run the replay on yours.
 
 Built by Ege Hazar with AI coding agents (Claude) doing most of the hands-on work.
