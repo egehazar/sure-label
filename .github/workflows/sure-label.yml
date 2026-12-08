@@ -3,7 +3,7 @@
 name: sure-label
 on:
   issues:
-    types: [opened]
+    types: [opened, edited]
   push:
     branches: [main]
   workflow_dispatch:

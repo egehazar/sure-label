@@ -103,13 +103,17 @@ of which the model's decision is about 11 seconds.
 - The model file (4.5 GB) and server are cached with `actions/cache` by a push run on the default
   branch; issue runs restore that cache instead of downloading.
 - An issue is title + the first ~1,500 characters of the body. On a laptop CPU, one issue takes 5–40 s.
-- Standard-library Python only.
+- When an issue it marked unsure is edited (title or body), it asks again; if it is now sure, it swaps
+  the unsure label for the chosen one. Edits to other issues are skipped before the model is restored,
+  so they cost a few seconds of runner time.
+- Standard-library Python only. Tests: `python -m unittest discover tests`.
 
 ## Limits
 
 - Labels must be described in words the issue text can match: types (bug, docs, feature) work well;
   ownership labels ("team-x") need descriptions of what that team owns.
-- It labels each issue once, when it is opened. It does not re-label edited issues yet (#3).
+- It never changes a label a person chose. After an edit it only revisits issues it marked unsure,
+  and if it is still unsure it leaves them alone.
 - Numbers above are two repos with type labels. Run the replay on yours.
 
 Built by Ege Hazar with AI coding agents (Claude) doing most of the hands-on work.

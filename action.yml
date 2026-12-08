@@ -1,5 +1,5 @@
 name: sure-label
-description: Label new issues with a small decision model that runs inside the Action. No API key. Labels only when sure.
+description: Label new issues with a small decision model that runs inside the Action. No API key. Labels only when sure; re-checks unsure issues when they are edited.
 branding:
   icon: tag
   color: green
@@ -22,12 +22,23 @@ inputs:
 runs:
   using: composite
   steps:
+    - name: Decide whether this event needs the model
+      id: decide
+      shell: bash
+      env:
+        WARM: ${{ inputs.warm-only }}
+        SURE_LABEL_CONFIG: ${{ inputs.config }}
+        PYTHONPATH: ${{ github.action_path }}
+      run: |
+        if [ "$WARM" = "true" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; else python3 -m sure_label.action --check; fi
     - name: Cache model and server
+      if: steps.decide.outputs.run == 'true'
       uses: actions/cache@v6
       with:
         path: ~/.cache/sure-label
         key: sure-label-${{ inputs.llama-release }}-${{ inputs.model-url }}
     - name: Download model and llama-server if missing
+      if: steps.decide.outputs.run == 'true'
       shell: bash
       env:
         MODEL_URL: ${{ inputs.model-url }}
@@ -44,7 +55,7 @@ runs:
         fi
         echo "SL_MODEL=$M" >> "$GITHUB_ENV"; echo "SL_SERVER_BIN=$C/$REL/llama-server" >> "$GITHUB_ENV"
     - name: Start decision server
-      if: inputs.warm-only != 'true'
+      if: steps.decide.outputs.run == 'true' && inputs.warm-only != 'true'
       shell: bash
       run: |
         set -euo pipefail
@@ -53,7 +64,7 @@ runs:
         for i in $(seq 1 120); do curl -sf http://127.0.0.1:8080/health >/dev/null && exit 0; sleep 2; done
         cat /tmp/sl-server.log; exit 1
     - name: Label the issue
-      if: inputs.warm-only != 'true'
+      if: steps.decide.outputs.run == 'true' && inputs.warm-only != 'true'
       shell: bash
       env:
         GITHUB_TOKEN: ${{ github.token }}
