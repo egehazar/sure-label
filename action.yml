@@ -16,6 +16,9 @@ inputs:
   dry-run:
     description: "true = only write the verdict to the job summary, do not label"
     default: "false"
+  warm-only:
+    description: "true = only download and cache the model and server (run on push to the default branch, so issue runs can restore the cache)"
+    default: "false"
 runs:
   using: composite
   steps:
@@ -23,8 +26,7 @@ runs:
       uses: actions/cache@v6
       with:
         path: ~/.cache/sure-label
-        key: sure-label-${{ inputs.llama-release }}-${{ hashFiles(inputs.config) }}-${{ inputs.model-url }}
-        restore-keys: sure-label-${{ inputs.llama-release }}-
+        key: sure-label-${{ inputs.llama-release }}-${{ inputs.model-url }}
     - name: Download model and llama-server if missing
       shell: bash
       env:
@@ -42,6 +44,7 @@ runs:
         fi
         echo "SL_MODEL=$M" >> "$GITHUB_ENV"; echo "SL_SERVER_BIN=$C/$REL/llama-server" >> "$GITHUB_ENV"
     - name: Start decision server
+      if: inputs.warm-only != 'true'
       shell: bash
       run: |
         set -euo pipefail
@@ -50,6 +53,7 @@ runs:
         for i in $(seq 1 120); do curl -sf http://127.0.0.1:8080/health >/dev/null && exit 0; sleep 2; done
         cat /tmp/sl-server.log; exit 1
     - name: Label the issue
+      if: inputs.warm-only != 'true'
       shell: bash
       env:
         GITHUB_TOKEN: ${{ github.token }}
