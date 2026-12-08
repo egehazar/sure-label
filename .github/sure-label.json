@@ -1,0 +1,10 @@
+{
+  "labels": {
+    "bug": "A bug report: sure-label crashes, errors, or applies a clearly wrong label.",
+    "enhancement": "A request for a new feature, option, or improvement.",
+    "documentation": "About the README, examples, or other documentation.",
+    "question": "A question about how to use or configure sure-label."
+  },
+  "threshold": 0.7,
+  "unsure_label": "needs-triage"
+}
