@@ -17,9 +17,29 @@ sure-label would have done. The maintainers' label is the right answer.
 | pandas-dev/pandas (5 labels, 40 each) | 200 | **71%** | **98.6%** (140/142) | 93.0% |
 | scikit-learn/scikit-learn (5 labels, natural mix) | 260 | **63%** | **93.9%** | 86.2% |
 
-Confidence threshold 0.7. For comparison, a large hosted chat model (DeepSeek V4 Pro) labelling every
-scikit-learn issue was right 88.1% of the time; the confident ~2/3 that sure-label keeps is more accurate than
-that, and the rest goes to a person instead of getting a guess.
+Confidence threshold 0.7.
+
+### Against hosted chat models
+
+Same issues, same label descriptions; each hosted model was asked to name one label (low effort / low
+reasoning). Per-issue answers are in [`results/compare/`](results/compare/).
+
+| | pandas, all 200 | pandas, the 71% sure-label labels | scikit-learn, all 260 | scikit-learn, the 63% sure-label labels |
+|---|---|---|---|---|
+| **sure-label** (free, runs in the Action) | 93.0% | **98.6%** | 86.2% | **93.9%** |
+| Claude Opus 5.5 | 96.0% | 98.6% | 85.8% | 93.9% |
+| Claude Haiku 5.5 | 94.0% | 98.6% | 87.3% | 91.5% |
+| DeepSeek V4 Pro | | | 88.1% | 93.9% |
+| DeepSeek V4 Flash | | | 88.5% | 92.7% |
+
+On the issues it labels, sure-label is as accurate as Claude Opus 5.5: on pandas both got the same 140 of those 142
+right, and on scikit-learn each got one right that the other missed. The gap is in the issues sure-label isn't
+sure about: there Opus is right 90% of the time on pandas against sure-label's 79%. That is why sure-label
+sends those to a person instead of guessing. No model gets far past 88% on scikit-learn, because many of
+its issues carry a label a reasonable person could dispute.
+
+(Haiku sometimes answered with a title prefix such as "PERF" or "DOC"; those were mapped to the matching
+label. Claude Opus 5.5 always answered with a label name.)
 
 The two confident "mistakes" on pandas: one is an issue titled "ENH: ..." that maintainers tagged Bug,
 the other a docs-link suggestion tagged Enhancement. Raising the threshold trades coverage for accuracy:
