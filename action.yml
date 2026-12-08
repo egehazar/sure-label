@@ -20,7 +20,7 @@ runs:
   using: composite
   steps:
     - name: Cache model and server
-      uses: actions/cache@v4
+      uses: actions/cache@v6
       with:
         path: ~/.cache/sure-label
         key: sure-label-${{ inputs.llama-release }}-${{ hashFiles(inputs.config) }}-${{ inputs.model-url }}

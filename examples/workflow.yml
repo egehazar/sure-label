@@ -5,11 +5,12 @@ on:
     types: [opened]
 permissions:
   issues: write
+  actions: write  # lets actions/cache save the model
 jobs:
   label:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           sparse-checkout: .github
-      - uses: egehazar/sure-label@v0
+      - uses: egehazar/sure-label@v0.1
