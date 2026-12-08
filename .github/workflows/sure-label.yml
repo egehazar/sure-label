@@ -1,14 +1,19 @@
 # Dogfood: label issues opened on this repo with the Action from this checkout.
+# Push/manual runs only warm the model cache (issue-triggered runs cannot save caches).
 name: sure-label
 on:
   issues:
     types: [opened]
+  push:
+    branches: [main]
+  workflow_dispatch:
 permissions:
   issues: write
-  actions: write  # lets actions/cache save the model
 jobs:
   label:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
       - uses: ./
+        with:
+          warm-only: ${{ github.event_name != 'issues' }}
