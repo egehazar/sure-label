@@ -1,0 +1,2006 @@
+{
+ "repo": "pandas-dev/pandas",
+ "threshold": 0.7,
+ "rows": [
+  {
+   "number": 66391,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/66391",
+   "title": "ENH: UnicodeDecodeError from read_csv could suggest common alternative encodings",
+   "label": "Enhancement",
+   "confidence": 0.92,
+   "sure": true,
+   "seconds": 11.6
+  },
+  {
+   "number": 64883,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/64883",
+   "title": "PERF: sort_index on RangeIndex with level= copies data blocks unnecessarily",
+   "label": "Performance",
+   "confidence": 0.831,
+   "sure": true,
+   "seconds": 64.2
+  },
+  {
+   "number": 71305,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/71305",
+   "title": "BUG: CSS border shorthand with a color like 'indigo' or 'aqua' loses color and width in Styler.to_excel",
+   "label": "Bug",
+   "confidence": 0.743,
+   "sure": true,
+   "seconds": 23.8
+  },
+  {
+   "number": 66203,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/66203",
+   "title": "PERF: High overhead in DataFrame.apply(raw=True) due to np.apply_along_axis",
+   "label": "Performance",
+   "confidence": 0.66,
+   "sure": false,
+   "seconds": 175.9
+  },
+  {
+   "number": 64915,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/64915",
+   "title": "ENH: Recursive Struct Explode",
+   "label": "Enhancement",
+   "confidence": 0.839,
+   "sure": true,
+   "seconds": 38.2
+  },
+  {
+   "number": 72008,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/72008",
+   "title": "DOC: clarify object inputs in isna and notna",
+   "label": "Docs",
+   "confidence": 0.902,
+   "sure": true,
+   "seconds": 26.1
+  },
+  {
+   "number": 71475,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/71475",
+   "title": "`any()` and `all()` methods return inconsistent types based on underlying storage - should they always return python `bool` ?",
+   "label": "Enhancement",
+   "confidence": 0.649,
+   "sure": false,
+   "seconds": 28.4
+  },
+  {
+   "number": 64229,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/64229",
+   "title": "PERF: loc/iloc setitem with list-of-lists unnecessarily round-trips through object array",
+   "label": "Performance",
+   "confidence": 0.773,
+   "sure": true,
+   "seconds": 43.9
+  },
+  {
+   "number": 62093,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/62093",
+   "title": "BUILD: Nightly wheel building failed for some platforms",
+   "label": "Build",
+   "confidence": 0.912,
+   "sure": true,
+   "seconds": 73.0
+  },
+  {
+   "number": 71988,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/71988",
+   "title": "DOC: to_datetime docstring does not explain format inference when format=None (e.g. ISO strings with and without fractional seconds)",
+   "label": "Docs",
+   "confidence": 0.915,
+   "sure": true,
+   "seconds": 44.1
+  },
+  {
+   "number": 72491,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/72491",
+   "title": "BUG: to_datetime(format=) and DatetimeIndex.strftime reject np.str_ formats",
+   "label": "Bug",
+   "confidence": 0.647,
+   "sure": false,
+   "seconds": 43.5
+  },
+  {
+   "number": 60606,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/60606",
+   "title": "BUILD: Remove tests folder in package distribution",
+   "label": "Build",
+   "confidence": 0.786,
+   "sure": true,
+   "seconds": 41.9
+  },
+  {
+   "number": 68437,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/68437",
+   "title": "DOC/RLS: improve the 3.1.0 whatsnew notes",
+   "label": "Docs",
+   "confidence": 0.724,
+   "sure": true,
+   "seconds": 38.7
+  },
+  {
+   "number": 61036,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/61036",
+   "title": "Correction: Adjust Dockerfile key value format",
+   "label": "Build",
+   "confidence": 0.214,
+   "sure": false,
+   "seconds": 26.9
+  },
+  {
+   "number": 64002,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/64002",
+   "title": "ENH: Refactor: centralize describe function selection",
+   "label": "Enhancement",
+   "confidence": 0.463,
+   "sure": false,
+   "seconds": 40.6
+  },
+  {
+   "number": 66263,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/66263",
+   "title": "PERF: Skip full array allocation in RangeIndex.isin for small query inputs",
+   "label": "Performance",
+   "confidence": 0.685,
+   "sure": false,
+   "seconds": 26.2
+  },
+  {
+   "number": 65160,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/65160",
+   "title": "PERF: Specify `how` when calling `merge._factorize_keys` when possible",
+   "label": "Performance",
+   "confidence": 0.282,
+   "sure": false,
+   "seconds": 28.8
+  },
+  {
+   "number": 62119,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/62119",
+   "title": "PERF: Importing pandas_parser lib takes 50MB of memory",
+   "label": "Performance",
+   "confidence": 0.799,
+   "sure": true,
+   "seconds": 149.2
+  },
+  {
+   "number": 71275,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/71275",
+   "title": "BUG: read_xml iterparse with repeated names loses values on large files",
+   "label": "Bug",
+   "confidence": 0.821,
+   "sure": true,
+   "seconds": 42.8
+  },
+  {
+   "number": 65895,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/65895",
+   "title": "failing tests when building pandas 2.3.3 with GCC 16 on i586",
+   "label": "Bug",
+   "confidence": 0.424,
+   "sure": false,
+   "seconds": 43.0
+  },
+  {
+   "number": 72247,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/72247",
+   "title": "CategoricalIndex.__contains__ returns False for the first category",
+   "label": "Bug",
+   "confidence": 0.735,
+   "sure": true,
+   "seconds": 109.2
+  },
+  {
+   "number": 65122,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/65122",
+   "title": "ENH: Add DataFrame.memory_report() for actionable dtype optimization suggestions",
+   "label": "Enhancement",
+   "confidence": 0.842,
+   "sure": true,
+   "seconds": 27.9
+  },
+  {
+   "number": 66133,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/66133",
+   "title": "ENH: Relational operators between series object to be allowed if matching indexes are found in both Series being compared",
+   "label": "Enhancement",
+   "confidence": 0.884,
+   "sure": true,
+   "seconds": 26.4
+  },
+  {
+   "number": 72553,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/72553",
+   "title": "DOC: PeriodIndex.shift docstring documents freq (which raises) and says it returns DatetimeIndex",
+   "label": "Docs",
+   "confidence": 0.914,
+   "sure": true,
+   "seconds": 27.0
+  },
+  {
+   "number": 63417,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/63417",
+   "title": "PERF/API: arithmetic result.index.dtype with mismatched-dtype equal-values indexes",
+   "label": "Performance",
+   "confidence": 0.626,
+   "sure": false,
+   "seconds": 39.9
+  },
+  {
+   "number": 66764,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/66764",
+   "title": "DOC:  visibility issues in dark mode for some of the content",
+   "label": "Docs",
+   "confidence": 0.85,
+   "sure": true,
+   "seconds": 26.0
+  },
+  {
+   "number": 71281,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/71281",
+   "title": "BUG: Styler title-mode tooltips misplaced or IndexError when rows are hidden",
+   "label": "Bug",
+   "confidence": 0.676,
+   "sure": false,
+   "seconds": 75.4
+  },
+  {
+   "number": 71253,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/71253",
+   "title": "BUG: to_offset raises TypeError instead of ValueError for non-string frequency",
+   "label": "Bug",
+   "confidence": 0.549,
+   "sure": false,
+   "seconds": 36.3
+  },
+  {
+   "number": 66499,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/66499",
+   "title": "BUG: DataFrame.eq() incorrectly rejects scalar strings in type annotations",
+   "label": "Bug",
+   "confidence": 0.231,
+   "sure": false,
+   "seconds": 23.7
+  },
+  {
+   "number": 66724,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/66724",
+   "title": "DOC: propagate #66666 for deprecating `select_dtypes` non-standard `datetimetz`/`period` dtype strings",
+   "label": "Docs",
+   "confidence": 0.846,
+   "sure": true,
+   "seconds": 192.4
+  },
+  {
+   "number": 71743,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/71743",
+   "title": "BUG: astype to a pyarrow timestamp type overwrites NaT in the original data",
+   "label": "Bug",
+   "confidence": 0.817,
+   "sure": true,
+   "seconds": 38.8
+  },
+  {
+   "number": 71022,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/71022",
+   "title": "BUG: Index comparison with itself skips nullable dtype semantics (numpy bool instead of boolean with NA)",
+   "label": "Bug",
+   "confidence": 0.514,
+   "sure": false,
+   "seconds": 39.1
+  },
+  {
+   "number": 66292,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/66292",
+   "title": "PERF: union_indexes is slow for homogeneous RangeIndexes during DataFrame concatenation",
+   "label": "Performance",
+   "confidence": 0.823,
+   "sure": true,
+   "seconds": 25.8
+  },
+  {
+   "number": 71941,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/71941",
+   "title": "BUG: to_sql writes timedelta64 columns in their own unit instead of nanoseconds (1000x too small with the default \"us\")",
+   "label": "Bug",
+   "confidence": 0.597,
+   "sure": false,
+   "seconds": 37.5
+  },
+  {
+   "number": 71766,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/71766",
+   "title": "DOC: ExtensionDtype.empty is not in the API reference",
+   "label": "Docs",
+   "confidence": 0.782,
+   "sure": true,
+   "seconds": 50.8
+  },
+  {
+   "number": 65553,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/65553",
+   "title": "ENH: Improve missing column KeyError message in DataFrame access",
+   "label": "Enhancement",
+   "confidence": 0.909,
+   "sure": true,
+   "seconds": 24.5
+  },
+  {
+   "number": 67018,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/67018",
+   "title": "DOC: Pluralise word in 'axis' parameter explanation for dropna() function",
+   "label": "Docs",
+   "confidence": 0.906,
+   "sure": true,
+   "seconds": 27.1
+  },
+  {
+   "number": 64627,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/64627",
+   "title": "ENH: Proposal for pd.col() for multi-column and regex column selection",
+   "label": "Enhancement",
+   "confidence": 0.929,
+   "sure": true,
+   "seconds": 39.9
+  },
+  {
+   "number": 64272,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/64272",
+   "title": "BUILD: generate_version.py line ending breaks build (WSL)",
+   "label": "Build",
+   "confidence": 0.851,
+   "sure": true,
+   "seconds": 77.4
+  },
+  {
+   "number": 70151,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/70151",
+   "title": "DOC: clarify and document ODS support in read_excel(), write_excel() and user guide",
+   "label": "Docs",
+   "confidence": 0.885,
+   "sure": true,
+   "seconds": 26.5
+  },
+  {
+   "number": 61566,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/61566",
+   "title": "BUILD: Installation issue on Mac with M1 Pro arm64 processor. pandas_parser.cpython-311-darwin.so is using x86_64 arch",
+   "label": "Build",
+   "confidence": 0.624,
+   "sure": false,
+   "seconds": 50.8
+  },
+  {
+   "number": 64146,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/64146",
+   "title": "PERF: `DataFrame.merge(sort=False)` slow for unsorted single-key integer joins when other side is sorted/unique and range-like",
+   "label": "Performance",
+   "confidence": 0.902,
+   "sure": true,
+   "seconds": 37.1
+  },
+  {
+   "number": 66564,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/66564",
+   "title": "DOC: 1.4 and earlier not available: 404 error",
+   "label": "Docs",
+   "confidence": 0.66,
+   "sure": false,
+   "seconds": 6.9
+  },
+  {
+   "number": 72507,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/72507",
+   "title": "BUG: DatetimeIndex.snap() with no argument raises: default freq \"S\" is not a valid alias",
+   "label": "Bug",
+   "confidence": 0.643,
+   "sure": false,
+   "seconds": 19.6
+  },
+  {
+   "number": 66207,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/66207",
+   "title": "PERF: Pure Python loops when calculating validity masks and offset arrays in Interchange Protocol",
+   "label": "Performance",
+   "confidence": 0.78,
+   "sure": true,
+   "seconds": 120.8
+  },
+  {
+   "number": 71055,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/71055",
+   "title": "DOC:  version added notes missing for the new DataFrame.filter / Series.filter parameters",
+   "label": "Docs",
+   "confidence": 0.822,
+   "sure": true,
+   "seconds": 109.8
+  },
+  {
+   "number": 71043,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/71043",
+   "title": "DOC: pandas.api.extensions.ExtensionArray methods missing from the API reference",
+   "label": "Docs",
+   "confidence": 0.787,
+   "sure": true,
+   "seconds": 25.7
+  },
+  {
+   "number": 66268,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/66268",
+   "title": "PERF: Fast-path DataFrame.dropna for homogeneous single-block DataFrames",
+   "label": "Performance",
+   "confidence": 0.643,
+   "sure": false,
+   "seconds": 26.2
+  },
+  {
+   "number": 65003,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/65003",
+   "title": "PERF: DataFrame row-wise .loc assignment is much slower with string_storage=\"pyarrow\" than \"python\"",
+   "label": "Performance",
+   "confidence": 0.916,
+   "sure": true,
+   "seconds": 26.0
+  },
+  {
+   "number": 64738,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/64738",
+   "title": "ENH: Add coerce errors functionality to pandas.Series.apply",
+   "label": "Enhancement",
+   "confidence": 0.961,
+   "sure": true,
+   "seconds": 27.0
+  },
+  {
+   "number": 61156,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/61156",
+   "title": "BUILD: Cython.Compiler.Errors: 'free_threading_config.pxi' not found",
+   "label": "Build",
+   "confidence": 0.831,
+   "sure": true,
+   "seconds": 39.5
+  },
+  {
+   "number": 72551,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/72551",
+   "title": "BUG: read_html(flavor=\"lxml\") rejects encoding=\"latin-1\"",
+   "label": "Bug",
+   "confidence": 0.654,
+   "sure": false,
+   "seconds": 37.0
+  },
+  {
+   "number": 69006,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/69006",
+   "title": "DOC: Incorrect missing-value representation in Python StringDtype documentation",
+   "label": "Docs",
+   "confidence": 0.909,
+   "sure": true,
+   "seconds": 22.6
+  },
+  {
+   "number": 66410,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/66410",
+   "title": "BUG: Cannot build `pandas` with MSVC",
+   "label": "Build",
+   "confidence": 0.897,
+   "sure": true,
+   "seconds": 110.9
+  },
+  {
+   "number": 71109,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/71109",
+   "title": "BUG: gufunc reducing object Series to a non-scalar object raises AttributeError",
+   "label": "Bug",
+   "confidence": 0.889,
+   "sure": true,
+   "seconds": 24.7
+  },
+  {
+   "number": 64363,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/64363",
+   "title": "PERF: datetime index getters functions are 10 times slower with ZoneInfo vs pytz timezone",
+   "label": "Performance",
+   "confidence": 0.897,
+   "sure": true,
+   "seconds": 38.8
+  },
+  {
+   "number": 71736,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/71736",
+   "title": "ENH: pandas to_sql add support for UPSERT operations (INSERT ... ON DUPLICATE KEY UPDATE)",
+   "label": "Enhancement",
+   "confidence": 0.958,
+   "sure": true,
+   "seconds": 109.7
+  },
+  {
+   "number": 66205,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/66205",
+   "title": "PERF: High overhead in stack frame warning inspections (find_stack_level)",
+   "label": "Performance",
+   "confidence": 0.749,
+   "sure": true,
+   "seconds": 38.3
+  },
+  {
+   "number": 65684,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/65684",
+   "title": "ENH: Add `df.corrupt()` accessor to inject random faults and typos for Data Science education",
+   "label": "Enhancement",
+   "confidence": 0.953,
+   "sure": true,
+   "seconds": 26.2
+  },
+  {
+   "number": 69477,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/69477",
+   "title": "PERF: `df.loc[row, cols]` returns a small Series that keeps a `(len(cols), len(df))` temporary array alive (regression from 2.x)",
+   "label": "Performance",
+   "confidence": 0.587,
+   "sure": false,
+   "seconds": 48.0
+  },
+  {
+   "number": 60495,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/60495",
+   "title": "BUG: Building pandas via pip fails in AIX due to use of lower meson version",
+   "label": "Build",
+   "confidence": 0.842,
+   "sure": true,
+   "seconds": 23.7
+  },
+  {
+   "number": 66285,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/66285",
+   "title": "BUILD: Fix and remove 32-bit compiler warning suppressions",
+   "label": "Build",
+   "confidence": 0.855,
+   "sure": true,
+   "seconds": 21.0
+  },
+  {
+   "number": 71742,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/71742",
+   "title": "DOC: Add `MultiIndex.to_list()` to docs and indicate that it returns a list of tuples",
+   "label": "Docs",
+   "confidence": 0.857,
+   "sure": true,
+   "seconds": 44.8
+  },
+  {
+   "number": 65837,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/65837",
+   "title": "PERF: Big slowdown of searchsorted on pd.Series",
+   "label": "Performance",
+   "confidence": 0.896,
+   "sure": true,
+   "seconds": 44.8
+  },
+  {
+   "number": 71978,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/71978",
+   "title": "BUG: Series.sort_values changes object dtype to str when it reorders string values",
+   "label": "Bug",
+   "confidence": 0.582,
+   "sure": false,
+   "seconds": 43.2
+  },
+  {
+   "number": 72399,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/72399",
+   "title": "BUG: to_json raises NotImplementedError for date32[pyarrow] and date64[pyarrow] (regression in 3.0)",
+   "label": "Bug",
+   "confidence": 0.892,
+   "sure": true,
+   "seconds": 35.0
+  },
+  {
+   "number": 62898,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/62898",
+   "title": "Missing manylinux wheels for nightly build",
+   "label": "Build",
+   "confidence": 0.933,
+   "sure": true,
+   "seconds": 31.3
+  },
+  {
+   "number": 64038,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/64038",
+   "title": "ENH: Allow merge to override columns",
+   "label": "Enhancement",
+   "confidence": 0.961,
+   "sure": true,
+   "seconds": 43.5
+  },
+  {
+   "number": 71376,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/71376",
+   "title": "BUG: DataFrame.query does not convert string literal when comparing to datetime64 column (returns empty)",
+   "label": "Bug",
+   "confidence": 0.79,
+   "sure": true,
+   "seconds": 81.6
+  },
+  {
+   "number": 65834,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/65834",
+   "title": "BUILD: pip install fails with build error",
+   "label": "Build",
+   "confidence": 0.909,
+   "sure": true,
+   "seconds": 156.3
+  },
+  {
+   "number": 71276,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/71276",
+   "title": "BUG: HDFStore.remove with an unsorted coordinate list deletes the wrong rows",
+   "label": "Bug",
+   "confidence": 0.813,
+   "sure": true,
+   "seconds": 36.9
+  },
+  {
+   "number": 65393,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/65393",
+   "title": "PERF: skip redundant Index.equals calls in pd.concat",
+   "label": "Performance",
+   "confidence": 0.817,
+   "sure": true,
+   "seconds": 38.1
+  },
+  {
+   "number": 71173,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/71173",
+   "title": "BUG: required initialization imports are deferred by global lazy imports",
+   "label": "Bug",
+   "confidence": 0.514,
+   "sure": false,
+   "seconds": 26.9
+  },
+  {
+   "number": 72511,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/72511",
+   "title": "BUG: RangeIndex.intersection ignores sort when both steps are negative",
+   "label": "Bug",
+   "confidence": 0.761,
+   "sure": true,
+   "seconds": 26.0
+  },
+  {
+   "number": 66389,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/66389",
+   "title": "ENH: Support `tz_convert` on naive timestamps when naive tz specified",
+   "label": "Enhancement",
+   "confidence": 0.931,
+   "sure": true,
+   "seconds": 76.8
+  },
+  {
+   "number": 66497,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/66497",
+   "title": "DOC: Installation guide uses outdated \"source activate\" conda syntax",
+   "label": "Docs",
+   "confidence": 0.874,
+   "sure": true,
+   "seconds": 25.3
+  },
+  {
+   "number": 66735,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/66735",
+   "title": "BLD: build failures of xsimd code on linux",
+   "label": "Build",
+   "confidence": 0.868,
+   "sure": true,
+   "seconds": 50.8
+  },
+  {
+   "number": 64126,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/64126",
+   "title": "PERF: Avoid drop_duplicates(keep=False) in DataFrame.__getitem__ for single-column access",
+   "label": "Performance",
+   "confidence": 0.695,
+   "sure": false,
+   "seconds": 38.1
+  },
+  {
+   "number": 64070,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/64070",
+   "title": "ENH: add `pd.col` to `pd.DataFrame.case_when`",
+   "label": "Enhancement",
+   "confidence": 0.856,
+   "sure": true,
+   "seconds": 30.1
+  },
+  {
+   "number": 71914,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/71914",
+   "title": "BUG: Timestamp.strftime raises AttributeError instead of TypeError for non-string format",
+   "label": "Bug",
+   "confidence": 0.824,
+   "sure": true,
+   "seconds": 43.6
+  },
+  {
+   "number": 67967,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/67967",
+   "title": "PERF: avoid redundant allocations in StringArray duplicated and value_counts",
+   "label": "Performance",
+   "confidence": 0.563,
+   "sure": false,
+   "seconds": 81.8
+  },
+  {
+   "number": 67985,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/67985",
+   "title": "BUG: validate_test_dependencies.py is blind to pixi [target.*.dependencies]",
+   "label": "Enhancement",
+   "confidence": 0.217,
+   "sure": false,
+   "seconds": 85.8
+  },
+  {
+   "number": 63433,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/63433",
+   "title": "BUG: DataFrame.astype leave the dataframe extremely fragmented (one block per column)",
+   "label": "Performance",
+   "confidence": 0.491,
+   "sure": false,
+   "seconds": 39.3
+  },
+  {
+   "number": 65908,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/65908",
+   "title": "BUILD: issue with loading the python library function",
+   "label": "Build",
+   "confidence": 0.469,
+   "sure": false,
+   "seconds": 38.2
+  },
+  {
+   "number": 72576,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/72576",
+   "title": "DOC: pd.unique docstring says any 1-D array-like is accepted, but lists and tuples raise",
+   "label": "Docs",
+   "confidence": 0.851,
+   "sure": true,
+   "seconds": 22.5
+  },
+  {
+   "number": 66807,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/66807",
+   "title": "ENH: Disclose offending values in `IntervalArray._validate`",
+   "label": "Enhancement",
+   "confidence": 0.893,
+   "sure": true,
+   "seconds": 21.2
+  },
+  {
+   "number": 61419,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/61419",
+   "title": "BUILD: Missing Windows free-threading wheel",
+   "label": "Build",
+   "confidence": 0.884,
+   "sure": true,
+   "seconds": 69.1
+  },
+  {
+   "number": 62146,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/62146",
+   "title": "BUG: Fails to Build on Raspberry Pi 3 (tested both 2.1.4, 2.3.1 and main Branch)",
+   "label": "Build",
+   "confidence": 0.918,
+   "sure": true,
+   "seconds": 34.0
+  },
+  {
+   "number": 62263,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/62263",
+   "title": "PERF: cache interleaved_dtype in fast_xs",
+   "label": "Performance",
+   "confidence": 0.603,
+   "sure": false,
+   "seconds": 68.7
+  },
+  {
+   "number": 71806,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/71806",
+   "title": "PERF: pd.eval() copies the whole result in reconstruct_object",
+   "label": "Performance",
+   "confidence": 0.681,
+   "sure": false,
+   "seconds": 35.2
+  },
+  {
+   "number": 63701,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/63701",
+   "title": "BLD: fix all compile warnings and re-enable -Werror on CI",
+   "label": "Build",
+   "confidence": 0.847,
+   "sure": true,
+   "seconds": 25.0
+  },
+  {
+   "number": 59923,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/59923",
+   "title": "Please upload built c extensions to PYPI. Llama-index needs installable pandas.",
+   "label": "Build",
+   "confidence": 0.655,
+   "sure": false,
+   "seconds": 22.4
+  },
+  {
+   "number": 67064,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/67064",
+   "title": "DOC: user guide SQL section lacks PostgreSQL (psycopg 3) recipes",
+   "label": "Docs",
+   "confidence": 0.85,
+   "sure": true,
+   "seconds": 67.3
+  },
+  {
+   "number": 66038,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/66038",
+   "title": "ENH: Add a way to directly access the NAType",
+   "label": "Enhancement",
+   "confidence": 0.876,
+   "sure": true,
+   "seconds": 22.7
+  },
+  {
+   "number": 72256,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/72256",
+   "title": "ENH: Series plot should warn about wrong call to plot or simply terminate if possible crash could happen",
+   "label": "Enhancement",
+   "confidence": 0.711,
+   "sure": true,
+   "seconds": 57.6
+  },
+  {
+   "number": 63603,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/63603",
+   "title": "ENH: stock_board_industry_name_em() be better,if add two items.",
+   "label": "Enhancement",
+   "confidence": 0.898,
+   "sure": true,
+   "seconds": 27.8
+  },
+  {
+   "number": 64454,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/64454",
+   "title": "Add ARM64 (AArch64) benchmark coverage (ASV runner) to monitor perf regressions and gaps (incl. Kunpeng)",
+   "label": "Enhancement",
+   "confidence": 0.506,
+   "sure": false,
+   "seconds": 30.3
+  },
+  {
+   "number": 61037,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/61037",
+   "title": "Metadata generation failed when installing PyQt5",
+   "label": "Build",
+   "confidence": 0.737,
+   "sure": true,
+   "seconds": 29.9
+  },
+  {
+   "number": 66261,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/66261",
+   "title": "PERF: C-Import low-level Cython utilities to bypass Python dispatch overhead",
+   "label": "Performance",
+   "confidence": 0.682,
+   "sure": false,
+   "seconds": 26.2
+  },
+  {
+   "number": 64888,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/64888",
+   "title": "BUILD: Update Pandas on Skills Network",
+   "label": "Build",
+   "confidence": 0.597,
+   "sure": false,
+   "seconds": 25.4
+  },
+  {
+   "number": 72554,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/72554",
+   "title": "DOC: GroupBy.sum/min/max engine docs refer to rolling apply and a nonexistent raw parameter",
+   "label": "Docs",
+   "confidence": 0.919,
+   "sure": true,
+   "seconds": 79.6
+  },
+  {
+   "number": 60947,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/60947",
+   "title": "BUILD: Trouble installing pandas on Windows",
+   "label": "Build",
+   "confidence": 0.887,
+   "sure": true,
+   "seconds": 147.9
+  },
+  {
+   "number": 72548,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/72548",
+   "title": "DOC: SemiMonthEnd/SemiMonthBegin docstrings give the wrong day_of_month range",
+   "label": "Docs",
+   "confidence": 0.891,
+   "sure": true,
+   "seconds": 27.5
+  },
+  {
+   "number": 62309,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/62309",
+   "title": "PERF: `to_numpy` is >3 orders of magnitude slower on tz aware datetimes",
+   "label": "Performance",
+   "confidence": 0.842,
+   "sure": true,
+   "seconds": 54.2
+  },
+  {
+   "number": 66574,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/66574",
+   "title": "DOC: rename_categories dict example is a no-op in categorical.rst",
+   "label": "Docs",
+   "confidence": 0.918,
+   "sure": true,
+   "seconds": 26.4
+  },
+  {
+   "number": 71509,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/71509",
+   "title": "BUG: assert_frame_equal failure message hides float differences below display.precision",
+   "label": "Enhancement",
+   "confidence": 0.415,
+   "sure": false,
+   "seconds": 40.9
+  },
+  {
+   "number": 64300,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/64300",
+   "title": "ENH: Plotting support for ExtensionArrays",
+   "label": "Enhancement",
+   "confidence": 0.753,
+   "sure": true,
+   "seconds": 40.2
+  },
+  {
+   "number": 71510,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/71510",
+   "title": "DOC: dev documentation (https://pandas.pydata.org/docs/dev/) returns 404",
+   "label": "Docs",
+   "confidence": 0.744,
+   "sure": true,
+   "seconds": 54.9
+  },
+  {
+   "number": 72571,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/72571",
+   "title": "DOC: GroupBy.nth See Also links to nonexistent Series.nth and DataFrame.nth",
+   "label": "Docs",
+   "confidence": 0.893,
+   "sure": true,
+   "seconds": 27.8
+  },
+  {
+   "number": 72090,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/72090",
+   "title": "ENH: American/British Spelling Tolerance",
+   "label": "Enhancement",
+   "confidence": 0.886,
+   "sure": true,
+   "seconds": 28.0
+  },
+  {
+   "number": 72303,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/72303",
+   "title": "BUG:  DataFrame.value_counts includes unobserved categorical combinations",
+   "label": "Enhancement",
+   "confidence": 0.261,
+   "sure": false,
+   "seconds": 99.8
+  },
+  {
+   "number": 61564,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/61564",
+   "title": "Failed to install pandas BUILD: 2.3.0 Windows",
+   "label": "Build",
+   "confidence": 0.888,
+   "sure": true,
+   "seconds": 43.4
+  },
+  {
+   "number": 71189,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/71189",
+   "title": "`pd.api.interchange.from_dataframe(pyarrow_table, allow_copy=False)` now raises RuntimeError",
+   "label": "Bug",
+   "confidence": 0.606,
+   "sure": false,
+   "seconds": 43.8
+  },
+  {
+   "number": 66197,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/66197",
+   "title": "PERF: String column serialization in Interchange protocol is slow",
+   "label": "Performance",
+   "confidence": 0.834,
+   "sure": true,
+   "seconds": 169.8
+  },
+  {
+   "number": 59504,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/59504",
+   "title": "BUILD: Python Docker Build Issues",
+   "label": "Build",
+   "confidence": 0.914,
+   "sure": true,
+   "seconds": 43.2
+  },
+  {
+   "number": 72509,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/72509",
+   "title": "BUG: Index.map to tuples drops a falsy index name (0 or \"\")",
+   "label": "Bug",
+   "confidence": 0.689,
+   "sure": false,
+   "seconds": 29.4
+  },
+  {
+   "number": 66496,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/66496",
+   "title": "DOC: On \"Contributing to the documentation\", Conflicting info on if Pandas uses Travis-CI or  GitHub Actions",
+   "label": "Docs",
+   "confidence": 0.61,
+   "sure": false,
+   "seconds": 26.2
+  },
+  {
+   "number": 68935,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/68935",
+   "title": "DOC: Broken links in stable \"Debugging C extensions\" documentation",
+   "label": "Docs",
+   "confidence": 0.898,
+   "sure": true,
+   "seconds": 40.3
+  },
+  {
+   "number": 64555,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/64555",
+   "title": "PERF: dates.apply(lambda x: 100 * x.year + x.month) in Stata writer can be vectorized",
+   "label": "Performance",
+   "confidence": 0.718,
+   "sure": true,
+   "seconds": 83.4
+  },
+  {
+   "number": 67728,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/67728",
+   "title": "ENH: Add DataFrame.headtail() to show first and last N rows together",
+   "label": "Enhancement",
+   "confidence": 0.947,
+   "sure": true,
+   "seconds": 28.1
+  },
+  {
+   "number": 65382,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/65382",
+   "title": "PERF: cache BlockManager.get_dtypes() result",
+   "label": "Performance",
+   "confidence": 0.77,
+   "sure": true,
+   "seconds": 56.3
+  },
+  {
+   "number": 71272,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/71272",
+   "title": "BUG: int32 + float32 Series loses precision above 1,000,000 elements",
+   "label": "Bug",
+   "confidence": 0.716,
+   "sure": true,
+   "seconds": 42.3
+  },
+  {
+   "number": 64250,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/64250",
+   "title": "PERF: object-dtype iloc setitem with datetimelike list-like indexers is slow on large arrays",
+   "label": "Performance",
+   "confidence": 0.916,
+   "sure": true,
+   "seconds": 40.8
+  },
+  {
+   "number": 67986,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/67986",
+   "title": "CI: sanitizers environment has no pyarrow, so the read_csv pyarrow string path is never sanitized",
+   "label": "Build",
+   "confidence": 0.338,
+   "sure": false,
+   "seconds": 167.2
+  },
+  {
+   "number": 65213,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/65213",
+   "title": "BUILD: meson.build fails in Pandas 2.3.1 as of earlier today due to meson 1.11 update",
+   "label": "Build",
+   "confidence": 0.912,
+   "sure": true,
+   "seconds": 40.8
+  },
+  {
+   "number": 65380,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/65380",
+   "title": "PERF: skip to_datetime cache=True overhead for input shapes where it cannot help",
+   "label": "Performance",
+   "confidence": 0.824,
+   "sure": true,
+   "seconds": 26.4
+  },
+  {
+   "number": 59851,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/59851",
+   "title": "BUILD: no linux-aarch64 wheels for v2.2.3?",
+   "label": "Build",
+   "confidence": 0.841,
+   "sure": true,
+   "seconds": 42.1
+  },
+  {
+   "number": 63687,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/63687",
+   "title": "ENH: `Timestamp.round`: officially accept `Timedelta` arguments",
+   "label": "Enhancement",
+   "confidence": 0.442,
+   "sure": false,
+   "seconds": 55.6
+  },
+  {
+   "number": 70884,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/70884",
+   "title": "PERF: Concatenating many MultiIndexes takes quadratic time since 2.1",
+   "label": "Performance",
+   "confidence": 0.855,
+   "sure": true,
+   "seconds": 41.7
+  },
+  {
+   "number": 60059,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/60059",
+   "title": "BLD: Drop Python 3.10 support",
+   "label": "Build",
+   "confidence": 0.559,
+   "sure": false,
+   "seconds": 27.8
+  },
+  {
+   "number": 67969,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/67969",
+   "title": "PERF: avoid temporary allocations in multi-block DataFrame axis=1 reductions",
+   "label": "Performance",
+   "confidence": 0.678,
+   "sure": false,
+   "seconds": 27.2
+  },
+  {
+   "number": 64054,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/64054",
+   "title": "ENH: add ability to style index names in to_excel",
+   "label": "Enhancement",
+   "confidence": 0.876,
+   "sure": true,
+   "seconds": 26.7
+  },
+  {
+   "number": 71254,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/71254",
+   "title": "BUG: Windows fatal exception: access violation in .core.algorithms.safe_sort() with Python 3.15",
+   "label": "Bug",
+   "confidence": 0.852,
+   "sure": true,
+   "seconds": 67.7
+  },
+  {
+   "number": 60016,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/60016",
+   "title": "BUILD: pandas fails to install with python-freethreading 3.13.0 final release",
+   "label": "Build",
+   "confidence": 0.841,
+   "sure": true,
+   "seconds": 54.4
+  },
+  {
+   "number": 63742,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/63742",
+   "title": "PERF: Improve performance of named aggregations with no relabling",
+   "label": "Performance",
+   "confidence": 0.849,
+   "sure": true,
+   "seconds": 41.1
+  },
+  {
+   "number": 71278,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/71278",
+   "title": "BUG: HDFStore.select with where, start/stop and chunksize returns wrong rows",
+   "label": "Bug",
+   "confidence": 0.899,
+   "sure": true,
+   "seconds": 43.5
+  },
+  {
+   "number": 69432,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/69432",
+   "title": "ENH: ArrowExtensionArray should be supported by HDFStore",
+   "label": "Enhancement",
+   "confidence": 0.843,
+   "sure": true,
+   "seconds": 70.4
+  },
+  {
+   "number": 62244,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/62244",
+   "title": "PERF: `DataFrame.unstack()` and `DataFrame.pivot_table()` upcasting take up more memory than needed",
+   "label": "Performance",
+   "confidence": 0.548,
+   "sure": false,
+   "seconds": 30.3
+  },
+  {
+   "number": 72578,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/72578",
+   "title": "DOC: IntervalIndex/IntervalArray docstrings link to a dead #intervalindex anchor",
+   "label": "Docs",
+   "confidence": 0.928,
+   "sure": true,
+   "seconds": 74.1
+  },
+  {
+   "number": 71459,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/71459",
+   "title": "BUG: dateutil timezones raise AttributeError with python-dateutil 3.0",
+   "label": "Bug",
+   "confidence": 0.872,
+   "sure": true,
+   "seconds": 40.1
+  },
+  {
+   "number": 63863,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/63863",
+   "title": "ENH: Data Entropy & Information Loss Tracking for DataFrame Transformations",
+   "label": "Enhancement",
+   "confidence": 0.95,
+   "sure": true,
+   "seconds": 26.9
+  },
+  {
+   "number": 66616,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/66616",
+   "title": "DOC: \"10 minutes to pandas\" guide doesn't explain that double brackets return a DataFrame, not a Series",
+   "label": "Docs",
+   "confidence": 0.9,
+   "sure": true,
+   "seconds": 33.2
+  },
+  {
+   "number": 65361,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/65361",
+   "title": "ENH: Introduce SECURITY.md",
+   "label": "Enhancement",
+   "confidence": 0.552,
+   "sure": false,
+   "seconds": 20.0
+  },
+  {
+   "number": 71158,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/71158",
+   "title": "BUG: read_csv silently misparses Unicode thousands and decimal markers",
+   "label": "Bug",
+   "confidence": 0.791,
+   "sure": true,
+   "seconds": 47.6
+  },
+  {
+   "number": 61563,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/61563",
+   "title": "Failed to install pandas==2.3.0 with Python 3.9",
+   "label": "Build",
+   "confidence": 0.868,
+   "sure": true,
+   "seconds": 134.7
+  },
+  {
+   "number": 62515,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/62515",
+   "title": "Pandas 2.3.3 and rhel7 compatibility",
+   "label": "Build",
+   "confidence": 0.749,
+   "sure": true,
+   "seconds": 27.6
+  },
+  {
+   "number": 64841,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/64841",
+   "title": "ENH: add method=\"time\" to .reindex() to interpolate timeseries to different DatetimeIndex",
+   "label": "Enhancement",
+   "confidence": 0.954,
+   "sure": true,
+   "seconds": 30.2
+  },
+  {
+   "number": 65252,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/65252",
+   "title": "BUILD: Fails with meson 1.11.0",
+   "label": "Build",
+   "confidence": 0.873,
+   "sure": true,
+   "seconds": 42.6
+  },
+  {
+   "number": 71835,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/71835",
+   "title": "BUG: Can't set a pint quantity scalar as index",
+   "label": "Bug",
+   "confidence": 0.811,
+   "sure": true,
+   "seconds": 83.9
+  },
+  {
+   "number": 72574,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/72574",
+   "title": "DOC: Iceberg user guide refers to a nonexistent selected_fields parameter of read_iceberg",
+   "label": "Docs",
+   "confidence": 0.955,
+   "sure": true,
+   "seconds": 26.8
+  },
+  {
+   "number": 61462,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/61462",
+   "title": "BUILD: Provide wheel for Windows ARM64",
+   "label": "Build",
+   "confidence": 0.625,
+   "sure": false,
+   "seconds": 41.3
+  },
+  {
+   "number": 72572,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/72572",
+   "title": "DOC: AttributeConflictWarning example passes positional arguments to to_hdf, which raises",
+   "label": "Docs",
+   "confidence": 0.87,
+   "sure": true,
+   "seconds": 28.0
+  },
+  {
+   "number": 68962,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/68962",
+   "title": "ENH: Total (that is: sum or \"margins\") for value_counts()",
+   "label": "Enhancement",
+   "confidence": 0.97,
+   "sure": true,
+   "seconds": 23.3
+  },
+  {
+   "number": 72564,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/72564",
+   "title": "BUG: Timedelta raises a numpy warning",
+   "label": "Bug",
+   "confidence": 0.372,
+   "sure": false,
+   "seconds": 85.4
+  },
+  {
+   "number": 69919,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/69919",
+   "title": "DOC: document unit-preserving behaviour in timedelta/datetime arithmetic",
+   "label": "Docs",
+   "confidence": 0.733,
+   "sure": true,
+   "seconds": 22.6
+  },
+  {
+   "number": 71298,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/71298",
+   "title": "BUG\uff1a read_csv(engine=\"pyarrow\") ignores encoding_errors for bytes input",
+   "label": "Bug",
+   "confidence": 0.822,
+   "sure": true,
+   "seconds": 111.0
+  },
+  {
+   "number": 72510,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/72510",
+   "title": "BUG: bool(DataFrame) error message suggests a.item(), which DataFrame lacks",
+   "label": "Enhancement",
+   "confidence": 0.394,
+   "sure": false,
+   "seconds": 25.6
+  },
+  {
+   "number": 65249,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/65249",
+   "title": "ENH: pd.crosstab with normalize='index' and margins=True drops the marginal 'Total' column.",
+   "label": "Enhancement",
+   "confidence": 0.553,
+   "sure": false,
+   "seconds": 25.5
+  },
+  {
+   "number": 71867,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/71867",
+   "title": "BUG: Mapping categorical dtypes to list fails (TypeError: unhashable type: 'list')",
+   "label": "Bug",
+   "confidence": 0.876,
+   "sure": true,
+   "seconds": 38.2
+  },
+  {
+   "number": 62449,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/62449",
+   "title": "ENH: Performance enhancements to nanops using `numba`",
+   "label": "Enhancement",
+   "confidence": 0.324,
+   "sure": false,
+   "seconds": 25.6
+  },
+  {
+   "number": 66140,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/66140",
+   "title": "ENH: Enable LSan in CI",
+   "label": "Build",
+   "confidence": 0.376,
+   "sure": false,
+   "seconds": 37.3
+  },
+  {
+   "number": 66630,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/66630",
+   "title": "DOC: Notes of `pd.crosstab` contradicts Examples on Categorical handling",
+   "label": "Docs",
+   "confidence": 0.902,
+   "sure": true,
+   "seconds": 37.3
+  },
+  {
+   "number": 63967,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/63967",
+   "title": "PERF: Offset classes access private variables via properties instead of directly in offsets.pyx",
+   "label": "Performance",
+   "confidence": 0.479,
+   "sure": false,
+   "seconds": 35.6
+  },
+  {
+   "number": 65190,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/65190",
+   "title": "ENH: Simplify reading vertically stacked CSV tables",
+   "label": "Enhancement",
+   "confidence": 0.915,
+   "sure": true,
+   "seconds": 35.2
+  },
+  {
+   "number": 63804,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/63804",
+   "title": "BUILD: Docs dependency fails on Python 3.14 due to outdated sphinx-theme-builder",
+   "label": "Build",
+   "confidence": 0.604,
+   "sure": false,
+   "seconds": 35.2
+  },
+  {
+   "number": 67970,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/67970",
+   "title": "PERF: avoid per-element group labels in nullable DataFrame axis=1 reductions",
+   "label": "Performance",
+   "confidence": 0.353,
+   "sure": false,
+   "seconds": 146.2
+  },
+  {
+   "number": 63712,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/63712",
+   "title": "ENH: Add high-level \"themes\" or \"presets\" to Styler API",
+   "label": "Enhancement",
+   "confidence": 0.963,
+   "sure": true,
+   "seconds": 37.9
+  },
+  {
+   "number": 72579,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/72579",
+   "title": "DOC: replace docstring lists AssertionError instead of ValueError; Index.replace lists dict as a value type",
+   "label": "Docs",
+   "confidence": 0.876,
+   "sure": true,
+   "seconds": 25.4
+  },
+  {
+   "number": 66725,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/66725",
+   "title": "DOC: propagate #64647 for deprecating `DatetimeIndex`/`TimedeltaIndex` constructor keywords",
+   "label": "Docs",
+   "confidence": 0.842,
+   "sure": true,
+   "seconds": 38.0
+  },
+  {
+   "number": 72512,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/72512",
+   "title": "DOC: to_pickle compression docs refer to nonexistent 'path_or_buf' parameter",
+   "label": "Docs",
+   "confidence": 0.91,
+   "sure": true,
+   "seconds": 25.4
+  },
+  {
+   "number": 65652,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/65652",
+   "title": "PERF: pandas.io.sql.has_table slow for ADBC driver with large database",
+   "label": "Performance",
+   "confidence": 0.863,
+   "sure": true,
+   "seconds": 27.5
+  },
+  {
+   "number": 65047,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/65047",
+   "title": "ENH/BUG: Utilize `_values_for_json` in `Series.to_json`",
+   "label": "Enhancement",
+   "confidence": 0.537,
+   "sure": false,
+   "seconds": 82.9
+  },
+  {
+   "number": 72282,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/72282",
+   "title": "ENH: Add a Series.fillmean() method",
+   "label": "Enhancement",
+   "confidence": 0.963,
+   "sure": true,
+   "seconds": 28.1
+  },
+  {
+   "number": 72573,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/72573",
+   "title": "DOC: HDFStore.create_table_index example raises because column A is not a data column",
+   "label": "Docs",
+   "confidence": 0.847,
+   "sure": true,
+   "seconds": 27.0
+  },
+  {
+   "number": 71515,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/71515",
+   "title": "BUG: ffill/bfill on a pyarrow-backed column without missing values returns a view, so modifying the result changes the original",
+   "label": "Bug",
+   "confidence": 0.628,
+   "sure": false,
+   "seconds": 54.8
+  },
+  {
+   "number": 71288,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/71288",
+   "title": "BUG: interval_range silently produces empty intervals and incorrect interval counts for large int64 values",
+   "label": "Bug",
+   "confidence": 0.847,
+   "sure": true,
+   "seconds": 28.3
+  },
+  {
+   "number": 59417,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/59417",
+   "title": "Unable to build pandas from source on Windows",
+   "label": "Build",
+   "confidence": 0.931,
+   "sure": true,
+   "seconds": 40.5
+  },
+  {
+   "number": 71128,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/71128",
+   "title": "BUG: `HDFStore.append` raises `Buffer dtype mismatch` instead of the \"different categories\" error when appending float categories to integer categories",
+   "label": "Bug",
+   "confidence": 0.776,
+   "sure": true,
+   "seconds": 41.1
+  },
+  {
+   "number": 63957,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/63957",
+   "title": "ENH: Allow `np.ndarray` in `check_result_array` for certain `dtype`",
+   "label": "Enhancement",
+   "confidence": 0.837,
+   "sure": true,
+   "seconds": 230.5
+  },
+  {
+   "number": 65863,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/65863",
+   "title": "ENH: Support %N directive in strptime parsing (to_datetime / Timestamp with format=)",
+   "label": "Enhancement",
+   "confidence": 0.867,
+   "sure": true,
+   "seconds": 122.1
+  },
+  {
+   "number": 61272,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/61272",
+   "title": "BUILD: Error installing pandas 2.2.3 on AIX 7.3 system (error: conflicting types for lockf64, lseek64, ftruncate64..)",
+   "label": "Build",
+   "confidence": 0.881,
+   "sure": true,
+   "seconds": 39.9
+  },
+  {
+   "number": 63636,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/63636",
+   "title": "ENH: Create `.rdiff()`, like `.diff()` but reversed, like `.rsub()` and `.sub()`",
+   "label": "Enhancement",
+   "confidence": 0.948,
+   "sure": true,
+   "seconds": 41.4
+  },
+  {
+   "number": 71295,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/71295",
+   "title": "BUG: reindex/get_indexer with method returns wrong positions when object-dtype target contains NaN",
+   "label": "Bug",
+   "confidence": 0.889,
+   "sure": true,
+   "seconds": 41.8
+  },
+  {
+   "number": 64303,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/64303",
+   "title": "PERF: DataFrame.describe() calls Series.reindex() N times instead of once",
+   "label": "Performance",
+   "confidence": 0.704,
+   "sure": true,
+   "seconds": 39.7
+  },
+  {
+   "number": 60184,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/60184",
+   "title": "BUG: TypeError: Cannot convert numpy.ndarray to numpy.ndarray",
+   "label": "Bug",
+   "confidence": 0.648,
+   "sure": false,
+   "seconds": 38.9
+  },
+  {
+   "number": 71159,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/71159",
+   "title": "BUG: `bfill`/`ffill` with `axis=1` ignore `inplace=True` and leave the original DataFrame unchanged",
+   "label": "Bug",
+   "confidence": 0.609,
+   "sure": false,
+   "seconds": 39.4
+  },
+  {
+   "number": 66745,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/66745",
+   "title": "ENH: Add pd.read_txt(...)",
+   "label": "Enhancement",
+   "confidence": 0.956,
+   "sure": true,
+   "seconds": 26.3
+  },
+  {
+   "number": 62690,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/62690",
+   "title": "There may be a problem in the Dockerfile provided in the root directory.",
+   "label": "Build",
+   "confidence": 0.888,
+   "sure": true,
+   "seconds": 39.0
+  },
+  {
+   "number": 64263,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/64263",
+   "title": "Suggestion: link a RAG / LLM debugging checklist (WFGY Problem Map) in the docs",
+   "label": "Docs",
+   "confidence": 0.747,
+   "sure": true,
+   "seconds": 26.2
+  },
+  {
+   "number": 72492,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/72492",
+   "title": "DOC: See Also links to core.window.* classes are broken",
+   "label": "Docs",
+   "confidence": 0.847,
+   "sure": true,
+   "seconds": 69.0
+  },
+  {
+   "number": 71996,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/71996",
+   "title": "ENH: Add random hot-deck (frequency-proportional) option to fillna for categorical data",
+   "label": "Enhancement",
+   "confidence": 0.964,
+   "sure": true,
+   "seconds": 25.9
+  },
+  {
+   "number": 59527,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/59527",
+   "title": "BUG: import has error ",
+   "label": "Bug",
+   "confidence": 0.599,
+   "sure": false,
+   "seconds": 39.1
+  },
+  {
+   "number": 69255,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/69255",
+   "title": "DOC: Incorrect read_hdf example",
+   "label": "Docs",
+   "confidence": 0.879,
+   "sure": true,
+   "seconds": 26.0
+  },
+  {
+   "number": 69444,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/69444",
+   "title": "ENH: Add optional checkpointing and recovery for long-running apply operations",
+   "label": "Enhancement",
+   "confidence": 0.938,
+   "sure": true,
+   "seconds": 33.2
+  },
+  {
+   "number": 66545,
+   "truth": "Enhancement",
+   "url": "https://github.com/pandas-dev/pandas/issues/66545",
+   "title": "ENH: Add limit_distance parameter to Series/DataFrame.interpolate",
+   "label": "Enhancement",
+   "confidence": 0.951,
+   "sure": true,
+   "seconds": 18.3
+  },
+  {
+   "number": 61079,
+   "truth": "Build",
+   "url": "https://github.com/pandas-dev/pandas/issues/61079",
+   "title": "BUILD: installation using wheels fails when using nix + uv2nix",
+   "label": "Build",
+   "confidence": 0.878,
+   "sure": true,
+   "seconds": 91.8
+  },
+  {
+   "number": 72217,
+   "truth": "Bug",
+   "url": "https://github.com/pandas-dev/pandas/issues/72217",
+   "title": "BUG: Series.dt.isocalendar() on ArrowDtype timestamps returns 0 instead of NA for missing values",
+   "label": "Bug",
+   "confidence": 0.859,
+   "sure": true,
+   "seconds": 76.0
+  },
+  {
+   "number": 67751,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/67751",
+   "title": "DOC: Opening a Pull Request Instructions Incorrect",
+   "label": "Docs",
+   "confidence": 0.887,
+   "sure": true,
+   "seconds": 29.5
+  },
+  {
+   "number": 62694,
+   "truth": "Performance",
+   "url": "https://github.com/pandas-dev/pandas/issues/62694",
+   "title": "PERF: rolling std/var x100 slower in current dev version",
+   "label": "Performance",
+   "confidence": 0.905,
+   "sure": true,
+   "seconds": 46.8
+  },
+  {
+   "number": 71163,
+   "truth": "Docs",
+   "url": "https://github.com/pandas-dev/pandas/issues/71163",
+   "title": "DOC: document `pd.Index.to_flat_index`",
+   "label": "Docs",
+   "confidence": 0.796,
+   "sure": true,
+   "seconds": 32.2
+  }
+ ]
+}

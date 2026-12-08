@@ -1,0 +1,12 @@
+{
+  "question": "What type of scikit-learn GitHub issue is this?",
+  "labels": {
+    "Bug": "A bug report: something in the library crashes, errors, or gives wrong results.",
+    "New Feature": "A request or proposal for a new feature, option, estimator, or capability.",
+    "Documentation": "About the documentation: docstrings, user guide, examples, or website text.",
+    "Build / CI": "About building, installing, packaging, or the continuous-integration test setup.",
+    "Performance": "About speed or memory use: something is too slow or uses too much memory."
+  },
+  "threshold": 0.7,
+  "unsure_label": "Needs Triage"
+}

@@ -1,0 +1,12 @@
+{
+  "question": "What type of pandas GitHub issue is this?",
+  "labels": {
+    "Bug": "A bug report: pandas crashes, raises an error, or gives a wrong result.",
+    "Enhancement": "A request for a new feature, option, or improvement to existing behaviour.",
+    "Docs": "About the documentation: docstrings, user guide, examples, or website text.",
+    "Performance": "About speed or memory use: something is too slow or uses too much memory.",
+    "Build": "About building, installing, packaging, or compiling pandas."
+  },
+  "threshold": 0.7,
+  "unsure_label": "Needs Triage"
+}

@@ -1,0 +1,4 @@
+__pycache__/
+results/*_log.txt
+results/server_log.txt
+*.gguf
