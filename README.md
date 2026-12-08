@@ -12,42 +12,40 @@ issue `Needs Triage` for a human. Wrong labels are worse than no label, so it wo
 The proof is a replay: take issues the maintainers already labelled, hide the label, and see what
 sure-label would have done. The maintainers' label is the right answer.
 
+Both repos use issue forms, and the forms give the answer away: a title starting `BUG:` or `ENH:`, a
+heading such as "Describe the bug". So the replay first removes everything the form adds (title prefixes,
+headings, checkboxes); the models only see what the person wrote.
+
 | Repo | Issues | Labelled automatically | Right on those | If it labelled everything |
 |---|---|---|---|---|
-| pandas-dev/pandas (5 labels, 40 each) | 200 | **71%** | **98.6%** (140/142) | 93.0% |
-| scikit-learn/scikit-learn (5 labels, natural mix) | 260 | **63%** | **93.9%** | 86.2% |
+| pandas-dev/pandas (5 labels, 40 each) | 200 | **59%** | **98.3%** (116/118) | 91.0% |
+| scikit-learn/scikit-learn (5 labels, natural mix) | 260 | **49%** | **90.6%** (116/128) | 84.2% |
 
-Confidence threshold 0.7.
+Confidence threshold 0.7. With the form text left in, it labels more (71% and 63%) at about the same accuracy.
 
 ### Against hosted chat models
 
-Same issues, same label descriptions; each hosted model was asked to name one label (low effort / low
-reasoning). Per-issue answers are in [`results/compare/`](results/compare/).
+Same issues, same form-free text, same label descriptions; each hosted model was asked to name one label
+(low effort). Per-issue answers are in [`results/compare/`](results/compare/).
 
-| | pandas, all 200 | pandas, the 71% sure-label labels | scikit-learn, all 260 | scikit-learn, the 63% sure-label labels |
+| | pandas, all 200 | pandas, the 59% sure-label labels | scikit-learn, all 260 | scikit-learn, the 49% sure-label labels |
 |---|---|---|---|---|
-| **sure-label** (free, runs in the Action) | 93.0% | **98.6%** | 86.2% | **93.9%** |
-| Claude Opus 5.5 | 96.0% | 98.6% | 85.8% | 93.9% |
-| Claude Haiku 5.5 | 94.0% | 98.6% | 87.3% | 91.5% |
-| DeepSeek V4 Pro | | | 88.1% | 93.9% |
-| DeepSeek V4 Flash | | | 88.5% | 92.7% |
+| **sure-label** (free, runs in the Action) | 91.0% | **98.3%** | 84.2% | **90.6%** |
+| Claude Opus 5.5 | 96.0% | 98.3% | 85.0% | 91.4% |
+| Claude Haiku 5.5 | 89.0% | 97.5% | 85.0% | 90.6% |
 
-On the issues it labels, sure-label is as accurate as Claude Opus 5.5: on pandas both got the same 140 of those 142
-right, and on scikit-learn each got one right that the other missed. The gap is in the issues sure-label isn't
-sure about: there Opus is right 90% of the time on pandas against sure-label's 79%. That is why sure-label
-sends those to a person instead of guessing. No model gets far past 88% on scikit-learn, because many of
-its issues carry a label a reasonable person could dispute.
+On the issues it labels, sure-label is as accurate as Claude Opus 5.5: on pandas they got exactly the same
+116 of 118 right; on scikit-learn Opus got two that sure-label missed and sure-label got one Opus missed.
+The gap is in the issues sure-label isn't sure about, where Opus is clearly better (93% vs 81% on pandas).
+That is why sure-label sends those to a person instead of guessing. No model gets far past 85% on
+scikit-learn, because many of its issues carry a label a reasonable person could dispute.
 
-(Haiku sometimes answered with a title prefix such as "PERF" or "DOC"; those were mapped to the matching
-label. Claude Opus 5.5 always answered with a label name.)
+Raising the threshold trades coverage for accuracy:
 
-The two confident "mistakes" on pandas: one is an issue titled "ENH: ..." that maintainers tagged Bug,
-the other a docs-link suggestion tagged Enhancement. Raising the threshold trades coverage for accuracy:
-
-| pandas threshold | 0.5 | 0.6 | 0.7 | 0.8 |
+| threshold | 0.6 | 0.7 | 0.8 | 0.9 |
 |---|---|---|---|---|
-| labelled | 91% | 84% | 71% | 58% |
-| right on those | 96.7% | 97.6% | 98.6% | 99.1% |
+| pandas: labelled / right | 70% / 97.1% | 59% / 98.3% | 42% / 98.8% | 10% / 100% |
+| scikit-learn: labelled / right | 64% / 90.4% | 49% / 90.6% | 30% / 92.2% | 11% / 96.6% |
 
 Run the replay on your own repo before installing:
 
@@ -114,6 +112,7 @@ of which the model's decision is about 11 seconds.
   ownership labels ("team-x") need descriptions of what that team owns.
 - It never changes a label a person chose. After an edit it only revisits issues it marked unsure,
   and if it is still unsure it leaves them alone.
-- Numbers above are two repos with type labels. Run the replay on yours.
+- Numbers above are two repos with type labels. Run the replay on yours. The replay command does
+  not strip issue-form text yet, so on a repo with forms it will look better than it is.
 
 Built by Ege Hazar with AI coding agents (Claude) doing most of the hands-on work.
